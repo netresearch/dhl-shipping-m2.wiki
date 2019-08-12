@@ -1,5 +1,3 @@
-# DHL Global Web Services for Magento 2
-
 The extension *DHL Global Web Services* (DHLGW) is a plugin to integrate DHL logistics APIs into the Magento 2 platform's order processing workflow. The core features of the extension are:
 
 * Display shipping rates in checkout
@@ -15,11 +13,11 @@ The extension is designed to connect to the web services of multiple DHL divisio
 * Shipping Core (Magento module): provide general, carrier-agnostic functionality, shared to and consumed by the carrier modules.
 * UI (Magento module): display the shipping core's features in the Magento frontend and admin panel
 
-## Technical Documentation
+### Technical Documentation
 
 A technical overview can be found in the [DHL Shipping Core Wiki](https://git.netresearch.de/dhl/global-web-services/module-shipping-core/wikis/home).
 
-## Installation
+### Installation
 
 As long as the extension is not officially published on Magento Marketplace or Packagist, perform the following steps to install all required packages:
 
