@@ -10,7 +10,7 @@ The extension is designed to connect to the web services of multiple DHL divisio
 
 * API SDKs (PHP libraries): encapsulate access to the DHL web services
 * Carriers (Magento modules): consume the Magento platform's shipping-related interfaces, apply DHL business logic, pass service requests to API SDKs
-* Shipping Core (Magento module): provide general, carrier-agnostic functionality, shared to and consumed by the carrier modules.
+* Shipping Core (Magento module): provide general, carrier-agnostic functionality, shared to and consumed by the carrier modules
 * UI (Magento module): display the shipping core's features in the Magento frontend and admin panel
 
 ### Technical Documentation
