@@ -81,5 +81,5 @@ As long as the extension is not officially published on Magento Marketplace or P
 
 2. Require the metapackage.
 ```
-composer require dhl/global-web-services:0.1.0
+composer require dhl/global-web-services:0.5.0
 ```
