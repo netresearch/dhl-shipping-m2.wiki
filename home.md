@@ -21,65 +21,71 @@ A technical overview can be found in the [DHL Shipping Core Wiki](https://git.ne
 
 As long as the extension is not officially published on Magento Marketplace or Packagist, perform the following steps to install all required packages:
 
-1. Add repositories to the root `composer.json`.
-```
-"repositories": [
-    {
-        "type": "composer",
-        "url": "https://repo.magento.com/"
-    },
-    {
-        "type": "vcs",
-        "url": "git@git.netresearch.de:dhl/global-web-services/global-web-services.git"
-    },
-    {
-        "type": "vcs",
-        "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-bcs.git"
-    },
-    {
-        "type": "vcs",
-        "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-parcel-management.git"
-    },
-    {
-        "type": "vcs",
-        "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-ecom-label-v1.git"
-    },
-    {
-        "type": "vcs",
-        "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-ecom-product-finder.git"
-    },
-    {
-        "type": "vcs",
-        "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-ecom-authentication.git"
-    },
-    {
-        "type": "vcs",
-        "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-express.git"
-    },
-    {
-        "type": "vcs",
-        "url": "git@git.netresearch.de:dhl/global-web-services/module-ui.git"
-    },
-    {
-        "type": "vcs",
-        "url": "git@git.netresearch.de:dhl/global-web-services/module-shipping-core.git"
-    },
-    {
-        "type": "vcs",
-        "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-paket.git"
-    },
-    {
-        "type": "vcs",
-        "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-ecommerce.git"
-    },
-    {
-        "type": "vcs",
-        "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-express.git"
-    }
-]
+1. Allow installation of development packages
+1. Add repositories to the root `composer.json`
+1. Require the metapackage
+
+```json
+{
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://repo.magento.com/"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/global-web-services.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-bcs.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-parcel-management.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-ecom-label-v1.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-ecom-product-finder.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-ecom-authentication.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-express.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/module-ui.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/module-shipping-core.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-paket.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-ecommerce.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-express.git"
+        }
+    ]
+}
 ```
 
-2. Require the metapackage.
 ```
 composer require dhl/global-web-services:0.5.0
 ```
