@@ -68,6 +68,10 @@ As long as the extension is not officially published on Magento Marketplace or P
         },
         {
             "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-bcs-returns.git"
+        },
+        {
+            "type": "vcs",
             "url": "git@git.netresearch.de:dhl/global-web-services/module-ui.git"
         },
         {
@@ -89,6 +93,10 @@ As long as the extension is not officially published on Magento Marketplace or P
         {
             "type": "vcs",
             "url": "git@git.netresearch.de:dhl/global-web-services/module-unified-tracking.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-paket-returns.git"
         }
     ]
 }
