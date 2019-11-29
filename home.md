@@ -44,7 +44,19 @@ As long as the extension is not officially published on Magento Marketplace or P
         },
         {
             "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-bcs-returns.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-location-finder.git"
+        },
+        {
+            "type": "vcs",
             "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-parcel-management.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-ecom-authentication.git"
         },
         {
             "type": "vcs",
@@ -56,10 +68,6 @@ As long as the extension is not officially published on Magento Marketplace or P
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-ecom-authentication.git"
-        },
-        {
-            "type": "vcs",
             "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-express.git"
         },
         {
@@ -68,7 +76,7 @@ As long as the extension is not officially published on Magento Marketplace or P
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-bcs-returns.git"
+            "url": "git@git.netresearch.de:dhl/global-web-services/module-shipping-core.git"
         },
         {
             "type": "vcs",
@@ -76,11 +84,11 @@ As long as the extension is not officially published on Magento Marketplace or P
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/module-shipping-core.git"
+            "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-paket.git"
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-paket.git"
+            "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-paket-returns.git"
         },
         {
             "type": "vcs",
@@ -93,15 +101,11 @@ As long as the extension is not officially published on Magento Marketplace or P
         {
             "type": "vcs",
             "url": "git@git.netresearch.de:dhl/global-web-services/module-unified-tracking.git"
-        },
-        {
-            "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-paket-returns.git"
         }
     ]
 }
 ```
 
 ```
-composer require dhl/global-web-services:0.5.0
+composer require dhl/global-web-services:^0.5.0
 ```
