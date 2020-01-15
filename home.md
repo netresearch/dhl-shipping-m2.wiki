@@ -107,5 +107,5 @@ As long as the extension is not officially published on Magento Marketplace or P
 ```
 
 ```
-composer require dhl/global-web-services:^0.5.0
+composer require dhl/shipping-solutions:^0.5.0
 ```
