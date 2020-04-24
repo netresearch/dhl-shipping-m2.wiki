@@ -1,6 +1,10 @@
 # DHL Shipping für Magento® 2
 
-Mit der Extension DHL Shipping für Magento® 2 können Händler Sendungen mit mehreren verschienden DHL-Abteilungen abwickeln. Die folgenden DHL-Abteilungen sind aktuell enthalten: 
+Mit der Extension DHL Shipping für Magento® 2 können Händler Sendungen mit mehreren verschienden DHL-Abteilungen („Carrier“) abwickeln.
+
+## Enthaltene DHL-Carrier
+
+Die folgenden DHL-Carrier sind aktuell enthalten: 
 
 - DHL Paket
 - DHL Paket Retoure
@@ -11,7 +15,7 @@ Die DHL Shipping-Extension für Magento® 2 besteht aus mehreren Paketen. Als In
 
 ## Verwendung
 
-Die DHL Shipping-Extension für Magento® 2 besteht aus separaten Paketen für jede unterstütze DHL-Abteilung („Carrier“).
+Die DHL Shipping-Extension für Magento® 2 besteht aus separaten Paketen für jede unterstütze DHL-Abteilung.
 
 Sie finden Dokumentation für die verschiedenen Carrier in dem jeweiligen Wiki auf GitHub:
 

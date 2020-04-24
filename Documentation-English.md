@@ -1,6 +1,10 @@
 # DHL Shipping for Magento® 2
 
-The DHL Shipping extension for Magento® 2 enables merchants to fulfill shipments with DHL carriers across multiple divisions. The following DHL carriers are currently included:
+The DHL Shipping extension for Magento® 2 enables merchants to fulfill shipments with DHL carriers across multiple divisions.
+
+## Included DHL Divisions
+
+The following DHL carriers are currently included:
 
 - DHL Paket
 - DHL Paket Returns
