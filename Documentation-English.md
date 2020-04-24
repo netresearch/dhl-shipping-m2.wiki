@@ -21,9 +21,9 @@ You can find documentation for the separate carrier packages in their respective
 
 - [DHL Paket & Paket Returns Wiki](https://github.com/netresearch/dhl-module-carrier-paket/wiki)
 
-## Uninstallation
+## System Requirements and Uninstallation
 
-You can find detailed uninstallation instructions in the README files of the carrier packages:
+You can find detailed system requirements and uninstallation instructions in the README files of the carrier packages:
 
 - [DHL Paket README](https://github.com/netresearch/dhl-module-carrier-paket)
 - [DHL Paket Returns README](https://github.com/netresearch/dhl-module-carrier-paket-returns)
