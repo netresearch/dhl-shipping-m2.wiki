@@ -13,7 +13,7 @@ The DHL Shipping extension for Magento® 2 consists of multiple packages. As an 
 
 The DHL Shipping extension for Magento® 2 consists of separate packages for each supported DHL division.
 
-You can find documentation for the separate carrier packages in their respective Wiki pages on GitHub:
+You can find documentation for the separate carrier packages on their respective Wiki pages on GitHub:
 
 - [DHL Paket & Paket Returns Wiki](https://github.com/netresearch/dhl-module-carrier-paket/wiki)
 
