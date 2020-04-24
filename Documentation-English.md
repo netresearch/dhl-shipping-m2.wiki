@@ -5,10 +5,6 @@ The DHL Shipping extension for Magento® 2 enables merchants to fulfill shipment
 - DHL Paket
 - DHL Paket Returns
 
-## Table of Contents
-
-[[_TOC_]]
-
 ## Installation
 
 The DHL Shipping extension for Magento® 2 consists of multiple packages. As an integrator, you acquire the [Composer metapackage](https://getcomposer.org/doc/04-schema.md#type) `dhl/shipping-solutions` from the [Magento® Marketplace](https://marketplace.magento.com/dhl-shipping-m2.html) which defines the composition of required packages. Proceed with the [installation via Magento® Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) or follow the [command line installation procedure](https://devdocs.magento.com/extensions/install/).
