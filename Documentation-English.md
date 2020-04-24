@@ -24,6 +24,10 @@ You can find detailed system requirements and uninstallation instructions in the
 - [DHL Paket README](https://github.com/netresearch/dhl-module-carrier-paket)
 - [DHL Paket Returns README](https://github.com/netresearch/dhl-module-carrier-paket-returns)
 
+To remove the DHL Shipping meta package from your system, run the following command from your Magento® 2 root directory:
+
+     composer remove dhl/shipping-m2
+
 ## Technical Support
 
 In case of questions or problems, please have a look at the Support Portal
