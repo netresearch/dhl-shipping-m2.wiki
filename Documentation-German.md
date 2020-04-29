@@ -1,10 +1,10 @@
 # DHL Shipping für Magento® 2
 
-Mit der Extension DHL Shipping für Magento® 2 können Händler Sendungen mit mehreren verschienden DHL-Abteilungen („Carrier“) abwickeln.
+Mit der Extension DHL Shipping für Magento® 2 können Händler Sendungen mit mehreren verschiedenen DHL-Versandmethoden abwickeln.
 
-## Enthaltene DHL-Carrier
+## Enthaltene DHL-Versandmethoden
 
-Die folgenden DHL-Carrier sind aktuell enthalten: 
+Die folgenden DHL-Versandmethoden sind aktuell enthalten: 
 
 - DHL Paket
 - DHL Paket Retoure
@@ -15,15 +15,15 @@ Die DHL Shipping-Extension für Magento® 2 besteht aus mehreren Paketen. Als In
 
 ## Verwendung
 
-Die DHL Shipping-Extension für Magento® 2 besteht aus separaten Paketen für jede unterstütze DHL-Abteilung.
+Die DHL Shipping-Extension für Magento® 2 besteht aus separaten Paketen für jede unterstütze DHL-Versandmethode.
 
-Sie finden Dokumentation für die verschiedenen Carrier in dem jeweiligen Wiki auf GitHub:
+Sie finden Dokumentation für die verschiedenen Versandmethoden in dem jeweiligen Wiki auf GitHub:
 
 - [DHL Paket & Paket Retoure Wiki](https://github.com/netresearch/dhl-module-carrier-paket/wiki)
 
 ## Systemanforderungen und Deinstallation
 
-Sie finden detaillierte Systemanforderungen und Anleitungen zur Deinstallation in den README-Dateien der einzelnen Carrier-Pakete:
+Sie finden detaillierte Systemanforderungen und Anleitungen zur Deinstallation in den README-Dateien der einzelnen Pakete:
 
 - [DHL Paket README](https://github.com/netresearch/dhl-module-carrier-paket)
 - [DHL Paket Returns README](https://github.com/netresearch/dhl-module-carrier-paket-returns)
