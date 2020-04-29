@@ -11,7 +11,7 @@ Die folgenden DHL-Versandmethoden sind aktuell enthalten:
 
 ## Installation
 
-Die DHL Shipping-Extension für Magento 2 besteht aus mehreren Paketen. Als Integrator erhalten Sie das [Composer-Metapackage](https://getcomposer.org/doc/04-schema.md#type) `dhl/shipping-solutions` vom [Magento® Marketplace](https://marketplace.magento.com/dhl-shipping-m2.html), das die Zusammensetzung der erforderlichen Pakete definiert. Fahren Sie mit der [Installation über den Magento® Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) fort oder nutzen Sie die [Befehlszeilen-Installationsprozedur](https://devdocs.magento.com/extensions/install/).
+Die DHL Shipping-Extension für Magento 2 besteht aus mehreren Paketen. Als Integrator erhalten Sie das [Composer-Metapackage](https://getcomposer.org/doc/04-schema.md#type) `dhl/shipping-solutions` vom [Magento Marketplace](https://marketplace.magento.com/dhl-shipping-m2.html), das die Zusammensetzung der erforderlichen Pakete definiert. Fahren Sie mit der [Installation über den Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) fort oder nutzen Sie die [Befehlszeilen-Installationsprozedur](https://devdocs.magento.com/extensions/install/).
 
 ## Verwendung
 
