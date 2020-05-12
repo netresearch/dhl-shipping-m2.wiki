@@ -17,6 +17,8 @@ Einzelne Versanddienstleistungen sind in dem jeweiligen Wiki auf GitHub dokument
 
 - [DHL Paket & Paket Retoure Wiki](https://github.com/netresearch/dhl-module-carrier-paket/wiki)
 
+> Die Versionsnummern, die in der Modulkonfiguration angezeigt werden, gehören zu den jeweiligen Composer-Paketen und sind nicht unbedingt identisch mit der Versionsnummer, die im Magento Marketplace angezeigt wird.
+
 ## Systemanforderungen und Deinstallation
 
 Sie finden detaillierte Systemanforderungen und Anleitungen zur Deinstallation in den README-Dateien der einzelnen Packages:
