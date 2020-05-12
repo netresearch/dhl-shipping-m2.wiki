@@ -17,6 +17,8 @@ Individual shipping services are documented on their respective Wiki pages on Gi
 
 - [DHL Paket & Paket Returns Wiki](https://github.com/netresearch/dhl-module-carrier-paket/wiki)
 
+> The version numbers displayed in the module configuration belong to the individual composer packages and are not the same as the version number displayed on the Magento Marketplace.
+
 ## System Requirements and Uninstallation
 
 You can find detailed system requirements and uninstallation instructions in the README files of the packages:
