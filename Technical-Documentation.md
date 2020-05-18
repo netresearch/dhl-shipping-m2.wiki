@@ -19,7 +19,9 @@ A technical overview can be found in the [DHL Shipping Core Wiki](https://git.ne
 
 ### Installation
 
-As long as the extension is not officially published on Magento Marketplace or Packagist, perform the following steps to install all required packages:
+The latest stable version is published on [Magento Marketplace](https://marketplace.magento.com/dhl-shipping-m2.html) and [Packagist](https://packagist.org/packages/dhl/shipping-m2).
+
+For the latest development version, perform the following steps to install all required packages:
 
 1. Allow installation of development packages
 1. Add repositories to the root `composer.json`
@@ -56,22 +58,6 @@ As long as the extension is not officially published on Magento Marketplace or P
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-ecom-authentication.git"
-        },
-        {
-            "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-ecom-label-v1.git"
-        },
-        {
-            "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-ecom-product-finder.git"
-        },
-        {
-            "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-express.git"
-        },
-        {
-            "type": "vcs",
             "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-unified-tracking.git"
         },
         {
@@ -92,14 +78,6 @@ As long as the extension is not officially published on Magento Marketplace or P
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-ecommerce.git"
-        },
-        {
-            "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-express.git"
-        },
-        {
-            "type": "vcs",
             "url": "git@git.netresearch.de:dhl/global-web-services/module-unified-tracking.git"
         }
     ]
@@ -107,5 +85,5 @@ As long as the extension is not officially published on Magento Marketplace or P
 ```
 
 ```
-composer require dhl/shipping-solutions:^0.5.0
+composer require dhl/shipping-m2:^1.1.0
 ```
