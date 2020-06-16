@@ -50,7 +50,7 @@ For the latest development version, perform the following steps to install all r
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-location-finder.git"
+            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-unified-location-finder.git"
         },
         {
             "type": "vcs",
