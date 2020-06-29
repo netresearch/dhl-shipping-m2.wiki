@@ -1,6 +1,8 @@
 # DHL Shipping for Magento 2
 
-The DHL Shipping extension for Magento 2 enables merchants to use different shipping services for order fulfillment. Currently included features comprise:
+The DHL Shipping extension for Magento 2 enables merchants to use different shipping services for order fulfillment.
+
+Currently included features comprise:
 
 - DHL Parcel Germany
 - DHL Parcel Germany Returns

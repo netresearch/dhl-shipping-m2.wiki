@@ -1,6 +1,8 @@
 # DHL Shipping für Magento 2
 
-Mit der Extension DHL Shipping für Magento 2 können Händler verschiedene Versanddienstleistungen für die Verarbeitung ihrer Sendungen nutzen. Aktuell enthalten sind:
+Mit der Extension DHL Shipping für Magento 2 können Händler verschiedene Versanddienstleistungen für die Verarbeitung ihrer Sendungen nutzen.
+
+Aktuell enthalten sind:
 
 - DHL Paket
 - DHL Paket Retoure
