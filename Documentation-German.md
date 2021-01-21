@@ -2,9 +2,9 @@
 
 Mit der Extension _Post & DHL Shipping_ für Magento 2 können Händler verschiedene Versanddienstleistungen für die Verarbeitung ihrer Sendungen nutzen:
 
-- Versandetiketten mit DHL Paket buchen
-- Retourenetiketten mit DHL Paket buchen
-- Briefmarken mit Deutsche Post Internetmarke buchen
+- Versandetiketten buchen über DHL Paket
+- Retourenetiketten buchen über DHL Paket
+- Briefmarken buchen über Deutsche Post Internetmarke
 - Adressen vervollständigen mit Deutsche Post Direkt Datafactory AUTOCOMPLETE
 - Adressprüfung und -korrektur durchführen mit Deutsche Post Direkt ADDRESSFACTORY
 
@@ -16,7 +16,7 @@ Die Module der Deutschen Post komplementieren die DHL-Kernmodule. Sollten Sie di
 
 ## Verwendung
 
-Die Funktionalität der Extension _Post & DHL Shipping_ für Magento 2_ wird durch mehrere Composer-Packages bereitgestellt.
+Die Funktionalität der Extension _Post & DHL Shipping_ für Magento 2 wird durch mehrere Composer-Packages bereitgestellt.
 
 Einzelne Versanddienstleistungen sind in dem jeweiligen Wiki auf GitHub dokumentiert:
 
