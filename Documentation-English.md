@@ -16,7 +16,7 @@ The Deutsche Post modules are included with the metapackage for comvenience. If 
 
 ## Usage
 
-The functionality of the DHL Shipping extension for Magento 2 is provided through multiple Composer packages.
+The functionality of the _Post & DHL Shipping_ extension for Magento 2 is provided through multiple Composer packages.
 
 Individual shipping services are documented on their respective Wiki pages on GitHub:
 
