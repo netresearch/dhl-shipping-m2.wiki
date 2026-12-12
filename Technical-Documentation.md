@@ -15,7 +15,7 @@ The extension is designed to connect to the web services of multiple DHL divisio
 
 ### Technical Documentation
 
-A technical overview can be found in the [DHL Shipping Core Wiki](https://git.netresearch.de/dhl/global-web-services/module-shipping-core/wikis/home).
+A technical overview can be found in the [DHL Shipping Core Wiki](https://git.lufox.de/dhl/global-web-services/module-shipping-core/wikis/home).
 
 ### Installation
 
@@ -38,47 +38,47 @@ For the latest development version, perform the following steps to install all r
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/global-web-services.git"
+            "url": "git@git.lufox.de:dhl/global-web-services/global-web-services.git"
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-bcs.git"
+            "url": "git@git.lufox.de:dhl/global-web-services/sdk-api-bcs.git"
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-bcs-returns.git"
+            "url": "git@git.lufox.de:dhl/global-web-services/sdk-api-bcs-returns.git"
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-unified-location-finder.git"
+            "url": "git@git.lufox.de:dhl/global-web-services/sdk-api-unified-location-finder.git"
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-parcel-management.git"
+            "url": "git@git.lufox.de:dhl/global-web-services/sdk-api-parcel-management.git"
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/sdk-api-unified-tracking.git"
+            "url": "git@git.lufox.de:dhl/global-web-services/sdk-api-unified-tracking.git"
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/module-shipping-core.git"
+            "url": "git@git.lufox.de:dhl/global-web-services/module-shipping-core.git"
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/module-ui.git"
+            "url": "git@git.lufox.de:dhl/global-web-services/module-ui.git"
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-paket.git"
+            "url": "git@git.lufox.de:dhl/global-web-services/module-carrier-paket.git"
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/module-carrier-paket-returns.git"
+            "url": "git@git.lufox.de:dhl/global-web-services/module-carrier-paket-returns.git"
         },
         {
             "type": "vcs",
-            "url": "git@git.netresearch.de:dhl/global-web-services/module-unified-tracking.git"
+            "url": "git@git.lufox.de:dhl/global-web-services/module-unified-tracking.git"
         }
     ]
 }
