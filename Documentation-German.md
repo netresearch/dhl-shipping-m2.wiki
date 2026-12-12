@@ -43,4 +43,4 @@ Um anschließend das *DHL Shipping* Metapackage aus Ihrem System zu entfernen, f
 
 Wenn Sie Fragen haben oder auf Probleme stoßen, werfen Sie bitte zuerst einen Blick in das Support-Portal (FAQ): https://dhl.support.netresearch.de
 
-Sollte sich das Problem damit nicht beheben lassen, können Sie das Support-Team über das o.g. Portal oder per E-Mail unter <dhl.support@netresearch.de> kontaktieren.
+Sollte sich das Problem damit nicht beheben lassen, können Sie das Support-Team über das o.g. Portal oder per E-Mail unter <dhl.support@lufox.de> kontaktieren.
