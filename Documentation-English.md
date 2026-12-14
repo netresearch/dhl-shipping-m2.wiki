@@ -42,7 +42,7 @@ To remove the DHL Shipping metapackage from your system after uninstallation of 
 ## Technical Support
 
 In case of questions or problems, please have a look at the Support Portal
-(FAQ) first: https://dhl.support.netresearch.de
+(FAQ) first: https://dhl.support.lufox.de
 
 If the problem cannot be resolved, you can contact the support team via the
 Support Portal or by sending an email to <dhl.support@lufox.de>
